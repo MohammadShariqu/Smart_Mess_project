@@ -1,0 +1,18 @@
+Project: Smart Mess Monitoring System - Leftover Detection
+Model Architecture: mess_leftover_mobilenetv2
+Version: v1.0
+
+Authors:
+- Mohammad Sharique
+- Sumit Chauhan
+- Aleena Qadeer
+- Mohd Anas
+- Sachin Kalraiya
+
+Author Line: Mohammad Sharique, Sumit Chauhan, Aleena Qadeer, Mohd Anas, Sachin Kalraiya
+
+Included Files:
+- leftover_finetuned_best_authored.keras
+- leftover_finetuned_fp32_authored.tflite
+- leftover_finetuned_int8_authored.tflite
+- labels.txt (UNTOUCHED -> 0: high, 1: low, 2: medium)
